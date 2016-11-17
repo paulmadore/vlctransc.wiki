@@ -7,4 +7,4 @@ Welcome to the vlctransc wiki!
 ### Recommendations
 
 #### Change jump length (in seconds) via VLC GUI
-[Description how to set the different jump sizes in VLC](https://biocinematics.blogspot.co.at/2014/05/better-transcription-with-vlc-and.html)
+[Description how to set the different jump sizes in VLC](https://biocinematics.blogspot.com/2014/05/better-transcription-with-vlc-and.html)
